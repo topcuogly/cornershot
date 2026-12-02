@@ -41,3 +41,7 @@ Build the debug APK from the project root:
 ```
 
 Run the unit tests with `./gradlew :app:testDebugUnitTest`.
+
+---
+
+Developed with GPT-6 Luna.
